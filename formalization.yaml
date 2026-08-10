@@ -53,9 +53,6 @@ result:
     be. What it offers is the other trade: Alpöge's one-page argument reaches
     the weaker conclusion from elementary inputs, and the whole of it is
     formalized here with no classical result assumed as a hypothesis.
-provenance:
-  result_origin: source-based
-
 related_formalizations:
   - id: https://github.com/plby/Erdos90
     relationship: independent

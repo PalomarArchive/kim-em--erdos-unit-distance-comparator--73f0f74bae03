@@ -42,3 +42,9 @@ The same script runs in CI on every push — see the badge/workflow under
 landrun needs the Nix store mounted read-only in its sandbox; wrap it as
 `landrun --rox /nix/store "$@"` and put that wrapper first in `PATH`
 before running `./verify.sh`.
+
+## Registry update playtest
+
+This commit removes a retired provenance field from the metadata and is used
+to exercise Palomar's prelaunch version-update path. It does not change the
+Lean statement, proof, dependencies, or Comparator configuration.
